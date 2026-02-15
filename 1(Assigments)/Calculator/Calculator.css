@@ -1,0 +1,78 @@
+body{
+margin: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+
+
+
+
+.cal{
+font-family: Arial, sans-serif;
+background-color: rgb(31, 28, 28);
+border-radius: 15px;
+max-width: 500px;
+overflow: hidden;
+}
+
+
+.keys{
+display: grid;
+grid-template-columns:repeat(4 , 1fr) ;
+gap: 10px;
+padding: 25px;
+}
+
+.display{
+width: 100%;
+padding: 50px;
+font-size: 5rem;
+text-align: left;
+border: none;
+background-color: rgb(66, 66, 66);
+color: white;
+}
+
+
+
+.button{
+width: 100px;
+height: 100px;
+border-radius: 50px;
+border: none;
+background-color: rgb(39, 39, 40);
+color: white;
+font-size: 3rem;
+font-weight: bold;
+cursor: pointer;
+}
+
+.button:hover{
+background-color: rgb(67, 67, 67);
+
+}
+.button:active{
+
+    background-color: rgb(113, 113, 113);
+}
+
+.imp{
+width: 100px;
+height: 100px;
+border-radius: 50px;
+border: none;
+color: white;
+font-size: 3rem;
+font-weight: bold;
+cursor: pointer;
+background-color: rgb(234, 105, 13);
+}
+
+.imp:hover{
+    background-color: rgb(240, 137, 63);
+}
+.imp:active{
+background-color: rgb(255, 106, 0);
+}
